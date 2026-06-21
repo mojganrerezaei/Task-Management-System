@@ -1,0 +1,53 @@
+
+
+
+{
+  "username": "admin",
+  "password": "admin123"
+}
+
+
+{
+  "username": "pone",
+  "email": "pone@gmail.com",
+  "password": "pone123456789",
+  "confirmPassword": "pone123456789"
+  new: pone1234567899
+}
+
+{
+  "username": "ali",
+  "email": "ali@gmail.com",
+  "password": "ali123456789",
+  "confirmPassword": "ali123456789"
+
+  NEWpassword2: ali12345678901
+}
+
+
+{
+  "username": "nakisa",
+  "email": "nakisa1920@gmail.com",
+  "password": "nakisa123456789",
+  "roleId": 2,
+  "enabled": true
+}
+
+{
+  "success": true,
+  "message": "User created successfully",
+  "data": {
+    "id": 4,
+    "username": "nakisa",
+    "email": "nakisa1920@gmail.com",
+    "role": "ROLE_USER",
+    "enabled": true
+  }
+}
+
+
+
+
+
+
+

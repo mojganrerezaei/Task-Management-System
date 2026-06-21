@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="
+           http://www.liquibase.org/xml/ns/dbchangelog
+           https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <!-- 1. Roles -->
+    <include file="db/changelog/changes/001-create-role-table.xml"/>
+
+    <!-- 2. Users -->
+    <include file="db/changelog/changes/002-create-user-table.xml"/>
+
+    <!-- 3. Projects -->
+    <include file="db/changelog/changes/003-create-project-table.xml"/>
+
+    <!-- 4. Tasks -->
+    <include file="db/changelog/changes/004-create-task-table.xml"/>
+
+    <!-- 5. Comments -->
+    <include file="db/changelog/changes/005-create-comment-table.xml"/>
+    <!-- 6. Create Password Reset -->
+    <include file="db/changelog/changes/006-create-password-reset-token-table.xml"/>
+
+</databaseChangeLog>
